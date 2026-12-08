@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maduna Capital Technologies — Quantitative market intelligence</title>
-<meta name="description" content="Maduna Capital Technologies finds short-lived pricing opportunities and captures the ones that last — proven in prediction markets, moving into crypto and financial markets. Johannesburg, South Africa.">
+<title>Maduna Capital Technologies — Quant-fund-grade AI strategies for financial markets</title>
+<meta name="description" content="Maduna Capital Technologies builds quant-fund-grade AI strategies for financial markets, from oil storage read off satellite images to statistical pairs trading. Johannesburg, South Africa.">
 <meta name="theme-color" content="#DFDFD9">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Maduna Capital Technologies">
-<meta property="og:description" content="One engine, three markets: prediction, crypto and financial. Built in Johannesburg.">
-<meta property="og:image" content="https://madunacapitaltechnologies.com/assets/logo-reveal-poster.jpg">
-<meta property="og:url" content="https://madunacapitaltechnologies.com/">
+<meta property="og:description" content="We build quant-fund-grade AI strategies for financial markets. Built in Johannesburg.">
+<meta property="og:image" content="https://www.madunacapitaltechnologies.com/assets/logo-reveal-poster.jpg">
+<meta property="og:url" content="https://www.madunacapitaltechnologies.com/">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,6 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script defer src="main.js"></script>
+<script type="module" src="models.js"></script>
 </head>
 <body>
 
@@ -27,10 +28,11 @@
   <div class="wrap nav-inner">
     <a href="#top" class="brand" aria-label="Maduna Capital Technologies, home"><img src="assets/logo-small.png" alt="Maduna Capital Technologies" width="150" height="99"></a>
     <nav aria-label="Main" class="nav-links">
-      <a href="#markets">Markets</a>
-      <a href="#prediction">Prediction</a>
-      <a href="#crypto">Crypto</a>
-      <a href="#financial">Financial</a>
+      <a href="#strategies">Strategies</a>
+      <a href="#approach">Approach</a>
+      <a href="#models">Models</a>
+      <a href="#proof">Proof</a>
+      <a href="#model">Business</a>
       <a href="#team">Team</a>
     </nav>
     <a href="#contact" class="pill pill-dark nav-cta"><span>Contact</span><span class="pill-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
@@ -43,7 +45,7 @@
 <section class="hero" id="top">
   <div class="wrap">
     <div class="hero-badges reveal">
-      <span class="chip chip-live"><span class="dot" aria-hidden="true"></span>Now raising our first round</span>
+      <span class="chip chip-live"><span class="dot" aria-hidden="true"></span>Raising our pre-seed round</span>
       <span class="chip chip-quiet">Johannesburg, South Africa · Est. 2026</span>
     </div>
 
@@ -54,11 +56,11 @@
     </figure>
 
     <div class="hero-copy">
-      <h1 class="reveal">We find the moments when markets disagree — and measure <em>exactly</em> how much of that disagreement can be captured.</h1>
-      <p class="lead reveal">One engine, three markets. Proven first in prediction markets, then carried into crypto, and finally into financial markets.</p>
+      <h1 class="reveal">We build <em>quant-fund-grade</em> AI strategies for financial markets.</h1>
+      <p class="lead reveal">From oil storage read off satellite images to statistical pairs trading: every strategy is researched, modelled and tested on data before it is built. Insights only — our platform places no trades.</p>
       <div class="hero-actions reveal">
         <a class="pill pill-blue" href="#contact"><span>Talk to the founders</span><span class="pill-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-        <a class="pill pill-ghost" href="#markets"><span>See the three markets</span><span class="pill-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
+        <a class="pill pill-ghost" href="#strategies"><span>See our strategies</span><span class="pill-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
       </div>
     </div>
   </div>
@@ -67,238 +69,182 @@
 <!-- MARQUEE -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Prediction markets</span><i>✦</i><span>Crypto markets</span><i>✦</i><span>Binance</span><i>✦</i><span>Financial markets</span><i>✦</i><span>Built and live-tested</span><i>✦</i><span>Measured before scaled</span><i>✦</i>
-    <span>Prediction markets</span><i>✦</i><span>Crypto markets</span><i>✦</i><span>Binance</span><i>✦</i><span>Financial markets</span><i>✦</i><span>Built and live-tested</span><i>✦</i><span>Measured before scaled</span><i>✦</i>
+    <span>Quantitative research</span><i>✦</i><span>Oil storage from space</span><i>✦</i><span>Pairs trading</span><i>✦</i><span>Cross-venue signals</span><i>✦</i><span>Survival models</span><i>✦</i><span>Financial markets</span><i>✦</i>
+    <span>Quantitative research</span><i>✦</i><span>Oil storage from space</span><i>✦</i><span>Pairs trading</span><i>✦</i><span>Cross-venue signals</span><i>✦</i><span>Survival models</span><i>✦</i><span>Financial markets</span><i>✦</i>
   </div>
 </div>
 
-<!-- THE OPPORTUNITY + WHAT WE DO -->
-<section class="section statement">
+<!-- THE OPPORTUNITY -->
+<section class="section statement" id="opportunity">
   <div class="wrap statement-grid">
     <div class="reveal">
       <p class="eyebrow">01 · The opportunity</p>
-      <h2>Wherever the same thing trades in many places, prices drift apart. Spotting a gap is easy. Knowing whether it will <em>last</em> long enough to act on is where the value is.</h2>
+      <h2>The best funds win on research: data others ignore, and the discipline to <em>test</em> every idea before money follows it.</h2>
+      <p class="fin-lead">That kind of research has been locked inside the largest funds. We build it from public and alternative data, at a fraction of the cost, for the teams that make the decisions.</p>
     </div>
     <div class="bigstat reveal">
-      <span class="bigstat-num"><span class="count" data-to="8400" data-sep="1">0</span>+</span>
-      <span class="bigstat-label">opportunities found in our first 17-day live test</span>
+      <span class="bigstat-num">$<span class="count" data-to="49.2" data-dec="1">0</span>bn</span>
+      <span class="bigstat-label">spent on financial market data in 2025, up 6.5% in a year, driven by automated trading and AI</span>
+      <p class="source source-tight">Source: Burton-Taylor / TP ICAP via FOW, 2026.</p>
     </div>
   </div>
 </section>
 
-<section class="section section-alt" id="what">
+<!-- STRATEGIES -->
+<section class="section section-alt" id="strategies">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">02 · What we do</p>
-      <h2>Find the opportunity. Know if it will last. Capture it carefully.</h2>
+      <p class="eyebrow">02 · Our strategies</p>
+      <h2>Three strategies, each built the way a quant fund would build it.</h2>
+      <p class="sec-sub">Each one starts from a question, a data source and a full written study. Nothing is claimed until it is measured.</p>
+    </div>
+
+    <div class="mkt-cards">
+      <div class="mkt-card reveal">
+        <span class="mkt-stage mono">Commodities</span>
+        <h3>Oil storage from space</h3>
+        <img class="mkt-img" src="assets/tanks.jpg" alt="Aerial image of oil storage tanks with floating roofs at Cushing, Oklahoma" width="1300" height="640">
+        <p>A floating roof sinks as a tank empties, so its shadow grows. Free satellite images give each tank’s barrels — detail the weekly report never publishes. Written up as a 113-page research roadmap.</p>
+        <span class="mkt-status mkt-next">In research</span>
+      </div>
+      <div class="mkt-card reveal">
+        <span class="mkt-stage mono">Equities</span>
+        <h3>Statistical pairs trading</h3>
+        <p>Two related shares that drift apart tend to come back together. We model when a gap is real, how strongly it pulls back, and when the relationship has broken — with a full guide, live 3D models and explainer videos.</p>
+        <span class="mkt-status mkt-next">In research · simulated</span>
+      </div>
+      <div class="mkt-card mkt-card-dark reveal">
+        <span class="mkt-stage mono">Market microstructure</span>
+        <h3>Cross-venue signals</h3>
+        <p>The same instrument priced on many venues at once. Our engine spots when they disagree and predicts how long each gap will last. Built, and live-tested on public prices.</p>
+        <span class="mkt-status mkt-later">Live-tested</span>
+      </div>
+    </div>
+    <p class="source">Tank image: USDA NAIP, public domain. Research results are simulated, are not forecasts, and are not financial advice.</p>
+  </div>
+</section>
+
+<!-- HOW WE BUILD -->
+<section class="section" id="approach">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">03 · How we build a strategy</p>
+      <h2>Research, model, test — then deliver.</h2>
+      <p class="sec-sub">The same discipline for every strategy, so a good story never stands in for evidence.</p>
     </div>
     <div class="rows">
       <article class="row reveal">
         <span class="row-num">01</span>
-        <h3>Find</h3>
-        <p>Our system watches thousands of live prices at once — far more than any person could — and spots the moments when they disagree.</p>
+        <h3>Research</h3>
+        <p>Start from a real question and data others overlook — satellite images, public price feeds, official reports — and write the full study before any code.</p>
         <span class="row-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span>
       </article>
       <article class="row reveal">
         <span class="row-num">02</span>
-        <h3>Judge</h3>
-        <p>Most opportunities vanish in seconds. Learning from our own data, we predict which ones will last long enough to be worth acting on.</p>
+        <h3>Model</h3>
+        <p>Turn the idea into mathematics and live, interactive models, so every assumption can be seen, questioned and changed.</p>
         <span class="row-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span>
       </article>
       <article class="row reveal">
         <span class="row-num">03</span>
-        <h3>Capture</h3>
-        <p>We act only on the best ones, sized to the capital we have, and measure every result — so growth is built on evidence, not hope.</p>
+        <h3>Test</h3>
+        <p>Run it on recorded data with costs included and no look-ahead, and keep only what survives.</p>
+        <span class="row-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span>
+      </article>
+      <article class="row reveal">
+        <span class="row-num">04</span>
+        <h3>Deliver</h3>
+        <p>Ship it as signals, data and research to the teams that decide. We supply the insight; our platform places no trades.</p>
         <span class="row-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ONE ENGINE, THREE MARKETS -->
-<section class="section" id="markets">
+<!-- MODELS -->
+<section class="section section-dark" id="models">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">03 · One engine, three markets</p>
-      <h2>The same technology, carried from one market to the next.</h2>
-      <p class="sec-sub">Each market is entered only after the one before it has proven itself with measured results.</p>
+      <p class="eyebrow eyebrow-warm">04 · Models</p>
+      <h2>The models behind the research.</h2>
+      <p class="sec-sub sub-dark">Every strategy is worked out as live, interactive 3D models before anything is built. A glimpse of a few; the full set is shown to investors and partners on request.</p>
     </div>
-
-    <div class="mkt-cards">
-      <a class="mkt-card reveal" href="#prediction">
-        <span class="mkt-stage mono">Stage 1 · Today</span>
-        <h3>Prediction &amp; event markets</h3>
-        <p>Built, live-tested and producing data. Our proving ground.</p>
-        <span class="mkt-status mkt-live">Live-tested</span>
-      </a>
-      <a class="mkt-card reveal" href="#crypto">
-        <span class="mkt-stage mono">Stage 2 · Next</span>
-        <h3>Crypto markets &amp; Binance</h3>
-        <p>Around the clock, on many exchanges, with open price data.</p>
-        <span class="mkt-status mkt-next">In preparation</span>
-      </a>
-      <a class="mkt-card mkt-card-dark reveal" href="#financial">
-        <span class="mkt-stage mono">Stage 3 · Later</span>
-        <h3>Financial markets</h3>
-        <p>The largest markets, entered with licensed partners.</p>
-        <span class="mkt-status mkt-later">Planned</span>
-      </a>
+    <div class="models">
+      <figure class="model reveal" data-model="lifetime"><div class="model-view"></div><figcaption><span class="mono">Cross-venue signals</span><h3>Gap lifetime</h3><p>How long a disagreement stays open, venue by venue.</p></figcaption></figure>
+      <figure class="model reveal" data-model="tank"><div class="model-view"></div><figcaption><span class="mono">Oil storage from space</span><h3>Floating-roof tank</h3><p>The roof rides on the oil; its shadow tells how full the tank is.</p></figcaption></figure>
+      <figure class="model reveal" data-model="globe"><div class="model-view"></div><figcaption><span class="mono">Oil storage from space</span><h3>From orbit</h3><p>The satellite pass that photographs the storage hub.</p></figcaption></figure>
+      <figure class="model reveal" data-model="correlation"><div class="model-view"></div><figcaption><span class="mono">Pairs trading</span><h3>Correlation surface</h3><p>How closely two instruments move together, and the day that changes.</p></figcaption></figure>
+      <figure class="model reveal" data-model="spread"><div class="model-view"></div><figcaption><span class="mono">Pairs trading</span><h3>The spread</h3><p>The gap between a pair, pulled back towards its usual level.</p></figcaption></figure>
+      <figure class="model reveal" data-model="landscape"><div class="model-view"></div><figcaption><span class="mono">Pairs trading</span><h3>Settings landscape</h3><p>Which choices matter, and which barely do.</p></figcaption></figure>
     </div>
+    <p class="source">Illustrations of our research models, drawn live in your browser. Pairs-trading work so far uses simulated prices only; nothing here is a result or financial advice.</p>
+  </div>
+</section>
 
-    <div class="transfer reveal" role="table" aria-label="Which parts of the technology carry over to each market">
-      <div class="tr-row tr-head" role="row">
-        <span role="columnheader">What carries over</span><span role="columnheader">Prediction</span><span role="columnheader">Crypto</span><span role="columnheader">Financial</span>
-      </div>
-      <div class="tr-row" role="row"><span role="cell">Watching thousands of prices at once</span><span role="cell" class="tr b">Built</span><span role="cell" class="tr a">Adapt</span><span role="cell" class="tr a">Adapt</span></div>
-      <div class="tr-row" role="row"><span role="cell">Recognising the same thing in every venue</span><span role="cell" class="tr b">Built</span><span role="cell" class="tr b">Simpler</span><span role="cell" class="tr b">Simpler</span></div>
-      <div class="tr-row" role="row"><span role="cell">Spotting when prices disagree</span><span role="cell" class="tr b">Built</span><span role="cell" class="tr b">Reuse</span><span role="cell" class="tr b">Reuse</span></div>
-      <div class="tr-row" role="row"><span role="cell">Predicting how long it will last</span><span role="cell" class="tr b">Built</span><span role="cell" class="tr b">Reuse</span><span role="cell" class="tr b">Reuse</span></div>
-      <div class="tr-row" role="row"><span role="cell">Sizing capital and moving money</span><span role="cell" class="tr b">Built</span><span role="cell" class="tr a">Adapt</span><span role="cell" class="tr n">New</span></div>
-      <div class="tr-row" role="row"><span role="cell">Recording every price for research</span><span role="cell" class="tr b">Built</span><span role="cell" class="tr b">Reuse</span><span role="cell" class="tr b">Reuse</span></div>
-      <p class="tr-key"><span class="tr b">Built / Reuse</span> works as is · <span class="tr a">Adapt</span> same idea, new connections · <span class="tr n">New</span> built for that market</p>
+<!-- PROOF -->
+<section class="section" id="proof">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">05 · Proof we can build</p>
+      <h2>The infrastructure is already running.</h2>
+      <p class="sec-sub">Licensed financial data is expensive, so we proved our engineering first on free, public prices. Our cross-venue engine — twelve services on Microsoft Azure — ran live for 17 days in October 2026, and we now record crypto exchange prices around the clock.</p>
+    </div>
+    <div class="stats stats-light">
+      <div class="stat reveal"><span class="stat-num"><span class="count" data-to="46.7" data-dec="1">0</span>M</span><span>price updates processed live</span></div>
+      <div class="stat reveal"><span class="stat-num">~<span class="count" data-to="19">0</span>µs</span><span>to detect a signal</span></div>
+      <div class="stat reveal"><span class="stat-num"><span class="count" data-to="79">0</span>%</span><span>of signals ranked correctly by our survival model</span></div>
+      <div class="stat reveal"><span class="stat-num"><span class="count" data-to="17">0</span></span><span>days live without a single restart</span></div>
     </div>
   </div>
 </section>
 
-<!-- STAGE 1: PREDICTION MARKETS -->
-<section class="section section-dark" id="prediction">
+<!-- BUSINESS MODEL -->
+<section class="section section-alt" id="model">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow eyebrow-warm">Stage 1 · Prediction &amp; event markets</p>
-      <h2>What we have today — and what it can earn.</h2>
-      <p class="sec-sub sub-dark">From our 17-day live test across six licensed South African operators, October 2026.</p>
-    </div>
-
-    <div class="stats">
-      <div class="stat reveal"><span class="stat-num"><span class="count" data-to="467">0</span></span><span>opportunities a day, on average</span></div>
-      <div class="stat reveal"><span class="stat-num"><span class="count" data-to="1.5" data-dec="1">0</span>%</span><span>typical locked-in return per opportunity</span></div>
-      <div class="stat reveal"><span class="stat-num"><span class="count" data-to="79">0</span>%</span><span>accuracy predicting which opportunities last longer</span></div>
-      <div class="stat reveal"><span class="stat-num"><span class="count" data-to="17">0</span></span><span>days running live without a single restart</span></div>
-    </div>
-
-    <div class="charts">
-      <figure class="chart reveal">
-        <figcaption><h3>Before a match starts, opportunities last long enough to act on</h3><p>Share still available two minutes after appearing</p></figcaption>
-        <div class="hbars">
-          <div class="hbar"><span class="hb-label">Soccer, before kick-off</span><span class="hb-track"><span class="hb-fill" style="--v:80%"></span></span><span class="hb-val">80%</span></div>
-          <div class="hbar"><span class="hb-label">Tennis, before the match</span><span class="hb-track"><span class="hb-fill" style="--v:74%"></span></span><span class="hb-val">74%</span></div>
-          <div class="hbar"><span class="hb-label">Basketball, before tip-off</span><span class="hb-track"><span class="hb-fill" style="--v:64%"></span></span><span class="hb-val">64%</span></div>
-          <div class="hbar"><span class="hb-label">Tennis, during play</span><span class="hb-track"><span class="hb-fill hb-warm" style="--v:1%"></span></span><span class="hb-val">1%</span></div>
-        </div>
-        <p class="chart-note">So we focus on opportunities before games start, where a person has time to act.</p>
-      </figure>
-
-      <figure class="chart reveal">
-        <figcaption><h3>Monthly earnings by starting capital</h3><p>Simulated from the live test, in rand, before costs</p></figcaption>
-        <div class="legend"><span><i class="lg lg-blue"></i>Best case</span><span><i class="lg lg-warm"></i>Conservative</span></div>
-        <div class="gbars">
-          <div class="gbar"><span class="gb-label">R10k</span><span class="gb-pair"><span class="gb gb-blue" style="--v:12.3%"><b>R9.6k</b></span><span class="gb gb-warm" style="--v:1.7%"><b>R1.3k</b></span></span></div>
-          <div class="gbar"><span class="gb-label">R30k</span><span class="gb-pair"><span class="gb gb-blue" style="--v:50.1%"><b>R39.2k</b></span><span class="gb gb-warm" style="--v:6.1%"><b>R4.8k</b></span></span></div>
-          <div class="gbar"><span class="gb-label">R60k</span><span class="gb-pair"><span class="gb gb-blue" style="--v:65.3%"><b>R51.1k</b></span><span class="gb gb-warm" style="--v:9%"><b>R7.0k</b></span></span></div>
-          <div class="gbar"><span class="gb-label">R100k</span><span class="gb-pair"><span class="gb gb-blue" style="--v:82.5%"><b>R64.6k</b></span><span class="gb gb-warm" style="--v:10.9%"><b>R8.5k</b></span></span></div>
-          <div class="gbar"><span class="gb-label">R200k</span><span class="gb-pair"><span class="gb gb-blue" style="--v:100%"><b>R78.3k</b></span><span class="gb gb-warm" style="--v:12.8%"><b>R10.0k</b></span></span></div>
-        </div>
-        <p class="chart-note">Conservative case: only the most reliable opportunities, two minutes to act, and one in five attempts failing.</p>
-      </figure>
-    </div>
-
-    <figure class="chart chart-wide reveal">
-      <figcaption><h3>From best case to conservative, on R60,000</h3><p>Monthly earnings as each real-world haircut is applied</p></figcaption>
-      <div class="wfall">
-        <div class="wf"><span class="wf-bar wf-full" style="--v:100%"></span><b>R51.1k</b><span>Best case</span></div>
-        <div class="wf"><span class="wf-bar" style="--v:35%"></span><b>R17.9k</b><span>Most reliable only</span></div>
-        <div class="wf"><span class="wf-bar" style="--v:29%"></span><b>R14.8k</b><span>Two minutes to act</span></div>
-        <div class="wf"><span class="wf-bar wf-end" style="--v:13.7%"></span><b>R7.0k</b><span>One in five fails</span></div>
-      </div>
-      <p class="chart-note">Even the conservative case is more than 10% a month on capital — against running costs under R2,000 a month. These are simulations; our research phase replaces them with measured results.</p>
-    </figure>
-
-    <p class="source">Market context: the two largest prediction-market platforms traded over US$44 billion between them in 2025 (<a href="https://www.kucoin.com/news/flash/kalshi-and-polymarket-combined-2025-trading-volume-surpasses-44-billion" rel="noopener">Odaily via KuCoin</a>; <a href="https://www.theblock.co/news/markets/2025-12-01-kalshi-and-polymarket-post-strongest-months-yet-with-nearly-8-billion-in-combined-november-volume-380909" rel="noopener">The Block</a>).</p>
-  </div>
-</section>
-
-<!-- STAGE 2: CRYPTO -->
-<section class="section" id="crypto">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Stage 2 · Crypto markets &amp; Binance</p>
-      <h2>The same engine, in a market that never closes.</h2>
-      <p class="sec-sub">The same coins trade on many exchanges at once, around the clock — the exact conditions our technology was built for.</p>
+      <p class="eyebrow">06 · Business model</p>
+      <h2>Strategy research and signals for trading and risk teams.</h2>
+      <p class="sec-sub">We start with design partners, then sell directly to funds, brokers and risk teams.</p>
     </div>
 
     <div class="fit">
-      <div class="fit-item reveal"><span class="fit-num mono">01</span><h3>Open 24/7</h3><p>No match schedule: opportunities appear day and night, every day of the year.</p></div>
-      <div class="fit-item reveal"><span class="fit-num mono">02</span><h3>Many exchanges, one asset</h3><p>The same coin, priced separately on every exchange — the disagreement our engine looks for.</p></div>
-      <div class="fit-item reveal"><span class="fit-num mono">03</span><h3>Open price data</h3><p>Leading exchanges publish their live prices openly, including Binance.</p></div>
-      <div class="fit-item reveal"><span class="fit-num mono">04</span><h3>Simpler to match</h3><p>A coin has one standard name everywhere, unlike team names — one of our hardest problems, already solved.</p></div>
-    </div>
-
-    <div class="charts">
-      <figure class="chart chart-light reveal">
-        <figcaption><h3>The size of the next market</h3><p>Trading volume in 2025, US dollars. Log scale, so the real gaps are far bigger than the bars suggest</p></figcaption>
-        <div class="hbars">
-          <div class="hbar"><span class="hb-label">Prediction markets</span><span class="hb-track"><span class="hb-fill" style="--v:32%"></span></span><span class="hb-val">$44 bn</span></div>
-          <div class="hbar"><span class="hb-label">Crypto, spot</span><span class="hb-track"><span class="hb-fill" style="--v:82%"></span></span><span class="hb-val">$18.6 tn</span></div>
-          <div class="hbar"><span class="hb-label">Crypto, futures</span><span class="hb-track"><span class="hb-fill hb-warm" style="--v:92%"></span></span><span class="hb-val">$61.7 tn</span></div>
-        </div>
-        <p class="chart-note">Crypto spot trading alone is around 400 times the size of prediction markets.</p>
-      </figure>
-
-      <figure class="chart chart-light reveal">
-        <figcaption><h3>Why Binance first</h3><p>Share of spot trading among the top ten exchanges, early 2026</p></figcaption>
-        <div class="donut-wrap">
-          <div class="donut" style="--v:34.9" role="img" aria-label="Binance about 35 percent, other top-ten exchanges about 65 percent"><span><b>~35%</b>Binance</span></div>
-          <ul class="donut-key"><li><i class="lg lg-blue"></i>Binance, the largest exchange</li><li><i class="lg lg-grey"></i>The other nine combined</li></ul>
-        </div>
-        <p class="chart-note">The deepest market is the natural anchor; each other exchange compared against it is a new pair that can disagree.</p>
-      </figure>
+      <div class="fit-item reveal"><span class="fit-num mono">01</span><h3>Strategy signals</h3><p>Each strategy’s live signals through an API and a dashboard, by subscription.</p></div>
+      <div class="fit-item reveal"><span class="fit-num mono">02</span><h3>Research and data</h3><p>The full studies, models and recorded datasets behind each strategy, licensed to trading and risk teams.</p></div>
+      <div class="fit-item reveal"><span class="fit-num mono">03</span><h3>Monitoring</h3><p>Cross-venue price monitoring and surveillance for venues, brokers and supervisors.</p></div>
+      <div class="fit-item reveal"><span class="fit-num mono">04</span><h3>Licensed, where legal</h3><p>Further products only with the right licences and partners, never around them.</p></div>
     </div>
 
     <div class="measure reveal">
-      <h3>What we’ll measure first</h3>
+      <h3>A growing market</h3>
       <ul>
-        <li>How often prices for the same coin disagree across exchanges, and by how much</li>
-        <li>How long those gaps last, using the lifetime models we already have</li>
-        <li>What remains after trading fees and the time it takes to move money between exchanges</li>
+        <li>Trade surveillance is forecast to grow from US$3.0bn in 2025 to US$5.9bn in 2030, 14.5% a year, as regulators tighten.</li>
+        <li>Average daily value traded on the Johannesburg Stock Exchange grew 32% in 2025: liquidity is growing at home.</li>
       </ul>
-      <p>We’ll publish projections for crypto once we have measured data, the same way we did for prediction markets.</p>
-    </div>
-
-    <p class="source">Sources: 2025 spot and futures volume (<a href="https://forklog.com/en/spot-cryptocurrency-market-reaches-18-6-trillion-in-2025/" rel="noopener">CryptoQuant via ForkLog</a>); Binance share, Q1 2026 (<a href="https://www.coinglass.com/learn/2026-q1-mktshare-report-en" rel="noopener">CoinGlass</a>); open market data (<a href="https://developers.binance.com/en/docs/products/spot/web-socket-streams" rel="noopener">Binance developer documentation</a>); prediction markets as above.</p>
-  </div>
-</section>
-
-<!-- STAGE 3: FINANCIAL -->
-<section class="section section-alt" id="financial">
-  <div class="wrap fin">
-    <div class="reveal">
-      <p class="eyebrow">Stage 3 · Financial markets</p>
-      <h2>Finally, the largest markets of all.</h2>
-      <p class="fin-lead">Shares, currencies and other listed instruments trade across many venues and products. The same three steps — find, judge, capture — apply, with the discipline that regulated markets demand.</p>
-      <div class="fin-points">
-        <div><h3>What carries over</h3><p>Watching many prices at once, spotting disagreements, predicting how long they last, and measuring every result.</p></div>
-        <div><h3>What’s different</h3><p>Regulated markets require licences and established partners. We will enter through licensed brokers and partners, not around them.</p></div>
-      </div>
-    </div>
-    <div class="fin-stat reveal">
-      <span class="bigstat-num">+<span class="count" data-to="32">0</span>%</span>
-      <span class="bigstat-label">growth in average daily value traded on the Johannesburg Stock Exchange in 2025 — liquidity is growing at home</span>
-      <p class="source source-tight">Source: <a href="https://group.jse.co.za/sites/ir.jse.co.za/files/media/documents/1-jse-ltd-integrated-annual-report-2025-30032026-published/1%20-%20JSE%20Ltd%20%E2%80%93%20Integrated%20Annual%20Report%202025%20%E2%80%93%2030032026%20-%20As%20published.pdf" rel="noopener">JSE Integrated Annual Report 2025</a>.</p>
+      <p>Sources: MarketsandMarkets, 2025; <a href="https://group.jse.co.za/sites/ir.jse.co.za/files/media/documents/1-jse-ltd-integrated-annual-report-2025-30032026-published/1%20-%20JSE%20Ltd%20%E2%80%93%20Integrated%20Annual%20Report%202025%20%E2%80%93%2030032026%20-%20As%20published.pdf" rel="noopener">JSE Integrated Annual Report 2025</a>.</p>
     </div>
   </div>
 </section>
 
-<!-- WHY US -->
+<!-- GROWTH + WHY US -->
 <section class="section" id="why">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">04 · Why back us</p>
-      <h2>A working product, a lean business and a disciplined plan.</h2>
+      <p class="eyebrow">07 · Growth to date</p>
+      <h2>Five months, founder-funded, running live.</h2>
     </div>
-    <div class="principles">
-      <div class="principle reveal"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>It already works</h3><p>Not an idea on a slide. The platform is built, has run live in real markets, and has produced the data our decisions are based on.</p></div>
-      <div class="principle reveal"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.2 1.1-2 2.5-2s2.5.8 2.5 2-1.1 1.7-2.5 2-2.5.8-2.5 2 1.1 2 2.5 2 2.5-.8 2.5-2"/></svg></span><h3>Lean to run</h3><p>The whole system costs under R2,000 a month to operate. Investment goes into people and capital, not overheads.</p></div>
-      <div class="principle reveal"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Measured, then scaled</h3><p>Each market must prove itself with real results before the next begins. We use only openly published information, and people make every capital decision.</p></div>
+    <div class="markets">
+      <ol class="timeline reveal">
+        <li><span class="t-dot" aria-hidden="true"></span><p class="t-when mono">July 2026</p><h3>Work begins</h3><p>Our first build, the cross-venue engine, goes live on public prices.</p></li>
+        <li><span class="t-dot" aria-hidden="true"></span><p class="t-when mono">5–22 October</p><h3>17-day live test</h3><p>46.7 million price updates and 8,406 signals timed, without a restart.</p></li>
+        <li><span class="t-dot" aria-hidden="true"></span><p class="t-when mono">23 October</p><h3>Company incorporated</h3><p>Maduna Capital Technologies (Pty) Ltd.</p></li>
+        <li><span class="t-dot" aria-hidden="true"></span><p class="t-when mono">November</p><h3>Crypto recording begins</h3><p>Our second free-data proving ground, recording prices across major exchanges around the clock.</p></li>
+        <li><span class="t-dot t-dot-dark" aria-hidden="true"></span><p class="t-when mono">November–December</p><h3>Financial-markets research</h3><p>Oil storage from satellite images, and statistical pairs trading.</p></li>
+      </ol>
+      <div class="principles principles-stack">
+        <div class="principle reveal"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>It already works</h3><p>Not an idea on a slide. Twelve services on Microsoft Azure, running live and producing the data our decisions are based on.</p></div>
+        <div class="principle reveal"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.2 1.1-2 2.5-2s2.5.8 2.5 2-1.1 1.7-2.5 2-2.5.8-2.5 2 1.1 2 2.5 2 2.5-.8 2.5-2"/></svg></span><h3>Lean to run</h3><p>The whole platform costs under US$100 a month to operate. Investment goes into people and licensed data, not overheads.</p></div>
+        <div class="principle reveal"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Hard to copy</h3><p>Our models learn from datasets we record ourselves, which grow every day our systems run. Code, research and data are proprietary.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -307,23 +253,25 @@
 <section class="section section-alt" id="team">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">05 · Leadership</p>
+      <p class="eyebrow">08 · Leadership</p>
       <h2>Meet the founders.</h2>
     </div>
     <div class="team">
       <article class="person reveal">
         <div class="photo"><img src="assets/sibonelo.jpg" alt="Sibonelo Maduna" width="800" height="890"><span class="photo-tag mono">CEO · Co-founder</span></div>
         <h3>Sibonelo Maduna</h3>
-        <p class="mono person-sub">BSc Computer Science &amp; Applied Mathematics · Wits</p>
-        <p>Built the company’s platform from the ground up and leads its technology and research.</p>
+        <p class="mono person-sub">Technology &amp; research</p>
+        <p>Final-year BSc Computer Science &amp; Applied Mathematics, Wits. Designed and built the whole platform — the engine, the survival models and all twelve services — and leads research.</p>
         <a class="mail" href="mailto:sibonelo@madunacapitaltechnologies.com">sibonelo@madunacapitaltechnologies.com</a>
+        <a class="linkedin" href="https://www.linkedin.com/in/sibonelo-blessing-maduna-267419321" rel="noopener" target="_blank" aria-label="Sibonelo Maduna on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg><span>LinkedIn</span></a>
       </article>
       <article class="person reveal">
         <div class="photo"><img src="assets/yakha.jpg" alt="Yakha Maninjwa" width="800" height="890"><span class="photo-tag mono">COO · Co-founder</span></div>
         <h3>Yakha Maninjwa</h3>
-        <p class="mono person-sub">BSc Economic Science, Mathematics &amp; Mathematical Statistics</p>
-        <p>Runs the company day to day and leads investor communication and strategy. Runs charity work through the Doppler and Yakha Ubuntu Foundation and the Mercy Foundation at JICC.</p>
+        <p class="mono person-sub">Strategy, operations &amp; investors</p>
+        <p>BSc Economic Science, Mathematics &amp; Mathematical Statistics, Wits. Runs the company day to day: strategy, operations and investors. Runs charity work through the Doppler and Yakha Ubuntu Foundation and the Mercy Foundation at JICC.</p>
         <a class="mail" href="mailto:yakha@madunacapitaltechnologies.com">yakha@madunacapitaltechnologies.com</a>
+        <a class="linkedin" href="https://www.linkedin.com/in/yakha-maninjwa-67a0812a2" rel="noopener" target="_blank" aria-label="Yakha Maninjwa on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg><span>LinkedIn</span></a>
       </article>
     </div>
   </div>
@@ -335,8 +283,8 @@
     <div class="cta reveal">
       <span class="corner tl"></span><span class="corner br"></span>
       <p class="eyebrow eyebrow-warm">Investors</p>
-      <h2>We’re raising our first round.</h2>
-      <p>If you’d like our investor presentation and to hear more, we’d love to talk.</p>
+      <h2>We’re raising our pre-seed round.</h2>
+      <p>We are looking for investors and design partners from anywhere in the world. If you’d like our investor presentation, or a walkthrough of our research, we’d love to talk.</p>
       <div class="cta-actions">
         <a class="pill pill-light" href="mailto:sibonelo@madunacapitaltechnologies.com?subject=Investor%20enquiry%20%E2%80%94%20Maduna%20Capital%20Technologies"><span>Email Sibonelo · CEO</span><span class="pill-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
         <a class="pill pill-outline-light" href="mailto:yakha@madunacapitaltechnologies.com?subject=Investor%20enquiry%20%E2%80%94%20Maduna%20Capital%20Technologies"><span>Email Yakha · COO</span><span class="pill-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
@@ -350,7 +298,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <img src="assets/logo-small.png" alt="" width="150" height="99">
-    <p>© <span id="year">2026</span> Maduna Capital Technologies · Johannesburg, South Africa · Simulated figures are not forecasts or guarantees.</p>
+    <p>© <span id="year">2026</span> Maduna Capital Technologies · Johannesburg, South Africa · Insights only: the platform places no trades. Research figures are simulated and are not financial advice.</p>
   </div>
 </footer>
 
